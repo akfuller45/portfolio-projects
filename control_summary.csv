@@ -1,0 +1,6 @@
+Control Name,Total Tested,Passed,Failed,Pass Rate (%),Effectiveness
+CTRL-001 Product Completeness,4068743,4068743,0,100.0,Effective
+CTRL-002 State Validation,4068743,4032543,36200,99.11,Effective
+CTRL-003 Duplicate Detection,4068743,4068743,0,100.0,Effective
+CTRL-004 Date Validation,4068743,4068743,0,100.0,Effective
+CTRL-005 Response Validation,4068743,4068742,1,100.0,Effective
