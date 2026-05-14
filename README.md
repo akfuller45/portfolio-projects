@@ -279,7 +279,7 @@ Potential future enhancements include:
 ---
 
 # Author
+
 Amiranda Fuller
-Amiranda Earnest
 
 Governance Analytics | Operational Risk | Data Governance | Business Intelligence
